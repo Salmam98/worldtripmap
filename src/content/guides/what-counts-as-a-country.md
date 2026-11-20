@@ -90,6 +90,10 @@ No. Article 1 of Hong Kong’s Basic Law reads: “The Hong Kong Special Adminis
 
 “State responsible” means the member of the United Nations that the territory belongs to or that answers for it abroad. The four in the last row are listed on their own, because naming a state for them would mean taking a side, or, for Antarctica, because there is none.
 
+## New countries, and countries that ended
+
+Kosovo is the place people most often call the world’s newest country. It is not one of the 195 here, because it is not a member of the United Nations; the newest member is South Sudan, admitted in 2011. [The newest countries in the world](/guides/newest-countries-in-the-world/) has the ten most recent with their dates, and [countries that no longer exist](/guides/countries-that-no-longer-exist/) covers the traffic the other way.
+
 ## How to count them
 
 1. **Keep one fixed list for your headline number.** The usual one is 195: the 193 members of the United Nations plus the Holy See and Palestine, its two observer states. Why other lists reach 211, 249 or 330 is covered in [how many countries there are](/guides/how-many-countries-are-there/).

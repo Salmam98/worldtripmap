@@ -13,6 +13,7 @@
  */
 import { WORLD_UNITS } from '../../src/data/definitions/world';
 import { LAND_AREA_YEAR, LAND_EXAMPLES, LAND_KM2, landKm2, LARGEST_TEN, WORLD_LAND_KM2 } from '../../src/data/reference/land-area';
+import { ADMISSIONS, FORMER_STATES } from '../../src/data/reference/un-membership';
 import { HERITAGE_CANADA } from '../../src/data/reference/unesco-canada';
 import { CANADA_REGIONS } from '../../src/data/definitions/canada';
 import {
@@ -59,6 +60,8 @@ function checklist(items: { name: string; note?: string }[], wide = false): stri
 }
 
 const worldName = new Map(WORLD_UNITS.map((unit) => [unit.id, unit.name]));
+/** The continent a country sits under on the map, by its id. */
+const continentOf = (id: string): string => continents().find((part) => part.countries.some((unit) => unit.id === id))!.name;
 /** A province or territory as it reads in a sentence: "the Northwest Territories". */
 const regionName = new Map(CANADA_REGIONS.map((region) => [region.id, region.name === 'Northwest Territories' ? 'the Northwest Territories' : region.name]));
 const bold = (text: string | number) => `**${text}**`;
@@ -142,6 +145,60 @@ function territoriesTable(): string {
       [bold('Total'), bold(TERRITORY_TOTAL), ''],
     ],
   );
+}
+
+// ------------------------------------------------- joining and leaving the UN
+
+/** A date of admission as it reads in a sentence: "14 July 2011". */
+function longDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+/** The newest members, newest first: the answer to "which is the newest country". */
+function newestCountries(): string {
+  const newest = [...ADMISSIONS].reverse().slice(0, 10);
+  return table(
+    'The ten states admitted to the United Nations most recently',
+    ['Country', 'Admitted to the United Nations', 'Continent on the map'],
+    ['l', 'l', 'l'],
+    newest.map((entry) => [worldName.get(entry.id)!, longDate(entry.date), continentOf(entry.id)]),
+  );
+}
+
+/** Every admission from 1990 on, gathered by the day it happened: the break-ups, seen at once. */
+function admissionsSince1990(): string {
+  const days = new Map<string, string[]>();
+  for (const entry of ADMISSIONS) days.set(entry.date, [...(days.get(entry.date) ?? []), worldName.get(entry.id)!]);
+  return table(
+    'States admitted to the United Nations from 1990 on',
+    ['Date of admission', 'How many', 'Which states'],
+    ['l', 'r', 'l'],
+    [
+      ...[...days].map(([date, names]) => [longDate(date), String(names.length), names.join(', ')]),
+      [bold('Total'), bold(ADMISSIONS.length), ''],
+    ],
+  );
+}
+
+/** The member states that ended, and what covers the same ground today. */
+function formerStates(): string {
+  return table(
+    'Member states of the United Nations that no longer exist',
+    ['Former state', 'Seat ended', 'Countries on the map today'],
+    ['l', 'r', 'r'],
+    [
+      ...FORMER_STATES.map((state) => [state.name, String(state.year), String(state.today.length)]),
+      [bold('Countries to tick in all'), '', bold(new Set(FORMER_STATES.flatMap((state) => state.today)).size)],
+    ],
+  );
+}
+
+/** What happened to each former state, and which countries to tick for a trip there. */
+function formerStatesList(): string {
+  return FORMER_STATES.map((state) => {
+    const names = state.today.map((id) => worldName.get(id)!);
+    return `### ${state.name}\n\n${state.what}\n\n**On the map today (${names.length}):** ${listOf(names)}.`;
+  }).join('\n\n');
 }
 
 // ------------------------------------------------------------ national parks
@@ -238,6 +295,10 @@ export const BLOCKS: Record<string, () => string> = {
   'land-examples': landExamples,
   'largest-ten': largestTen,
   'continent-counts': continentCounts,
+  'newest-countries': newestCountries,
+  'admissions-since-1990': admissionsSince1990,
+  'former-states': formerStates,
+  'former-states-list': formerStatesList,
   'countries-checklist': countriesChecklist,
   'territories-checklist': territoriesChecklist,
   'territories-by-state': territoriesTable,

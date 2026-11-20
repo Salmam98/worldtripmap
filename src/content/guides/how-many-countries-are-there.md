@@ -78,4 +78,6 @@ No authority defines this, so set a rule and keep to it. The usual choices run f
 
 Open the [world map](/maps/world/), tick the countries you have explored in the list (it is quicker than hunting for small ones on the map), and read the count at the top. If a friend uses a different app, expect a different total, and now you know why.
 
+The 195 is also a number with a history. It has grown 38 times since 1990, most recently when South Sudan joined in 2011, and seven member states have ended along the way: see [the newest countries in the world](/guides/newest-countries-in-the-world/) and [countries that no longer exist](/guides/countries-that-no-longer-exist/).
+
 Prefer paper? The [countries checklist](/guides/countries-visited-checklist/) has all 195 by continent on one page. And once you have a count, [what percentage of the world you have visited](/guides/what-percentage-of-the-world-have-you-visited/) is one division away.

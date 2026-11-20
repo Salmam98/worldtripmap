@@ -379,4 +379,6 @@ Two decisions make your count mean something.
 1. **What counts as a visit.** A layover, a night, a day trip across a border? There is no official rule, so pick one and keep to it. The options are in [what counts as visiting a country](/guides/what-counts-as-visiting-a-country/).
 2. **Which list.** This one has 195. Others have 193, 211 or 249, for reasons explained in [how many countries there are](/guides/how-many-countries-are-there/).
 
+3. **What to do about an old trip.** The list holds the countries that exist today, so a trip to Yugoslavia or the Soviet Union counts as whichever country holds that ground now. The seven states that have ended, and what each became, are in [countries that no longer exist](/guides/countries-that-no-longer-exist/). The other end of the same story, the states that joined most recently, is in [the newest countries in the world](/guides/newest-countries-in-the-world/).
+
 When you have your number, [turn it into a percentage](/guides/what-percentage-of-the-world-have-you-visited/): it is your count divided by 195.

@@ -122,4 +122,6 @@ Every figure on the site says what it is a share of. The rules are set out on th
 
 “I have been to 23 of the 195 countries, about 12%.” A number, the list it is measured against, and nothing rounded up.
 
+One footnote on the denominator: 195 is what the world adds up to now. It was 38 states smaller in 1990, and [the newest countries in the world](/guides/newest-countries-in-the-world/) shows when each of them joined.
+
 If you have not counted yet, the [countries checklist](/guides/countries-visited-checklist/) lists all 195 by continent. If you are unsure whether a layover counts, see [what counts as visiting a country](/guides/what-counts-as-visiting-a-country/). And once the number is on a map, [how to print a travel map poster](/guides/print-a-travel-map-poster/) explains how to get it onto a wall.

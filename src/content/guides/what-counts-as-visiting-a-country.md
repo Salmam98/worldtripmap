@@ -78,4 +78,6 @@ The [world map](/maps/world/) does not impose a rule. You mark what you count, a
 
 One limit no rule can fix: a tick on a country says you were there, not how much of it you saw. For Canada you can go a level deeper and tick cities, parks and landmarks inside each province on the [Canada map](/maps/canada/).
 
+One case no rule covers: a country that has since ended. A trip to Czechoslovakia or the Soviet Union counts for whichever country holds that ground today, which is set out in [countries that no longer exist](/guides/countries-that-no-longer-exist/).
+
 To start counting, use the [countries checklist](/guides/countries-visited-checklist/). To see why another app gives you a different total, read [how many countries there are](/guides/how-many-countries-are-there/).

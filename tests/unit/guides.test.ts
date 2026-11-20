@@ -8,6 +8,7 @@ import { CANADA_POPULATION_2021, CMA_POPULATION_2021, CMA_POPULATION_2021_TOTAL 
 import { CANADA_PLACES } from '../../src/data/definitions/canada-places';
 import { WORLD_UNITS } from '../../src/data/definitions/world';
 import { LAND_EXAMPLES, LAND_KM2, landKm2, LARGEST_TEN, WORLD_LAND_KM2 } from '../../src/data/reference/land-area';
+import { ADMISSIONS, FORMER_STATES, UN_FOUNDING_MEMBERS, UN_MEMBERS_TODAY } from '../../src/data/reference/un-membership';
 import { HERITAGE_CANADA, HERITAGE_TENTATIVE } from '../../src/data/reference/unesco-canada';
 import {
   capitalsOutsideCmas,
@@ -213,6 +214,96 @@ describe('percentages of the world', () => {
   });
 });
 
+describe('joining and leaving the United Nations', () => {
+  const newest = prose(guide('newest-countries-in-the-world'));
+  const former = prose(guide('countries-that-no-longer-exist'));
+  const units = new Map(WORLD_UNITS.map((unit) => [unit.id, unit]));
+
+  it('counts the members the United Nations says it has, which is what the map holds', () => {
+    expect(UN_MEMBERS_TODAY).toBe(UN_MEMBER_TOTAL);
+    expect(UN_FOUNDING_MEMBERS).toBe(51);
+    expect(newest).toContain('original 51 member states in 1945 and has 193 today');
+  });
+
+  it('lists admissions that are countries on the map, each once, oldest first', () => {
+    expect(ADMISSIONS).toHaveLength(38);
+    expect(new Set(ADMISSIONS.map((entry) => entry.id)).size).toBe(ADMISSIONS.length);
+    for (const entry of ADMISSIONS) {
+      expect(units.get(entry.id)?.status, entry.id).toBe('un-member');
+      expect(entry.date, entry.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(entry.date >= '1990-01-01', entry.id).toBe(true);
+    }
+    for (let i = 1; i < ADMISSIONS.length; i++) expect(ADMISSIONS[i].date >= ADMISSIONS[i - 1].date, ADMISSIONS[i].id).toBe(true);
+  });
+
+  it('names the newest member and the three before it, as the guide opens', () => {
+    const last = ADMISSIONS.at(-1)!;
+    expect([last.id, last.date]).toEqual(['SSD', '2011-07-14']);
+    const since2000 = ADMISSIONS.filter((entry) => entry.date >= '2001-01-01').map((entry) => entry.id);
+    expect(since2000.sort()).toEqual(['CHE', 'MNE', 'SSD', 'TLS']);
+    expect(newest).toContain('South Sudan, which the United Nations admitted on 14 July 2011');
+    expect(newest).toContain('Those four are the only states admitted this century');
+  });
+
+  it('counts the surge of the early 1990s the way the guide states it', () => {
+    const between = (from: string, to: string) => ADMISSIONS.filter((entry) => entry.date >= from && entry.date <= to).length;
+    expect(between('1990-01-01', '1994-12-31')).toBe(29);
+    expect(ADMISSIONS.filter((entry) => entry.date === '1991-09-17')).toHaveLength(7);
+    expect(ADMISSIONS.filter((entry) => entry.date === '1992-03-02')).toHaveLength(9);
+    expect(newest).toContain('Twenty-nine states were admitted in the five years from 1990 to 1994');
+    expect(newest).toContain('seven states joined on 17 September 1991, and nine more on 2 March 1992');
+    expect(newest).toContain('grew by 38 states in the 21 years to 2011');
+  });
+
+  it('has twelve Soviet republics admitted in their own right, beside the three that were already members', () => {
+    const soviet = FORMER_STATES.find((state) => state.id === 'ussr')!;
+    expect(soviet.today).toHaveLength(15);
+    const admitted = soviet.today.filter((id) => ADMISSIONS.some((entry) => entry.id === id));
+    expect(admitted).toHaveLength(12);
+    // Russia continued the seat; Ukraine and Belarus held their own from 1945.
+    expect(soviet.today.filter((id) => !admitted.includes(id)).sort()).toEqual(['BLR', 'RUS', 'UKR']);
+    expect(soviet.what).toContain('24 December 1991');
+  });
+
+  it('turns seven former states into the 28 countries the guide tells you to tick', () => {
+    expect(FORMER_STATES).toHaveLength(7);
+    expect(new Set(FORMER_STATES.map((state) => state.id)).size).toBe(7);
+    for (const state of FORMER_STATES) {
+      expect(state.today.length, state.name).toBeGreaterThan(0);
+      expect(new Set(state.today).size, state.name).toBe(state.today.length);
+      for (const id of state.today) expect(units.get(id)?.status, `${state.name}: ${id}`).toBe('un-member');
+      expect(state.what.endsWith('.'), state.name).toBe(true);
+      expect(state.year, state.name).toBeGreaterThanOrEqual(1945);
+    }
+    expect(new Set(FORMER_STATES.flatMap((state) => state.today)).size).toBe(28);
+    expect(former).toContain('they cover 28 of today’s countries');
+    expect(former).toContain('Seven member states of the United Nations have ended since 1945');
+    const kinds = (kind: string) => FORMER_STATES.filter((state) => state.kind === kind).length;
+    expect([kinds('came-apart'), kinds('merged'), kinds('joined')]).toEqual([4, 2, 1]);
+    // Only a state that came apart leaves more than one country to tick.
+    for (const state of FORMER_STATES) expect(state.today.length > 1, state.name).toBe(state.kind === 'came-apart');
+    expect(former).toContain('Four of them came apart, two merged into a single seat that still stands, and one joined its neighbour');
+  });
+
+  it('ties the split countries to the dates on file', () => {
+    for (const [id, date] of [['ERI', '1993-05-28'], ['SSD', '2011-07-14']] as const) {
+      expect(ADMISSIONS.find((entry) => entry.id === id)!.date).toBe(date);
+    }
+    expect(former).toContain('Eritrea was admitted on 28 May 1993');
+    expect(former).toContain('South Sudan was admitted on 14 July 2011');
+    // Neither parent state ended, so neither is on the list of former states.
+    for (const id of ['ETH', 'SDN']) expect(FORMER_STATES.flatMap((state) => state.today)).not.toContain(id);
+  });
+
+  it('promises only the older names the map can actually find', () => {
+    const alias = (name: string) => WORLD_UNITS.find((unit) => unit.aliases?.includes(name))!;
+    for (const [old, now] of [['Burma', 'Myanmar'], ['Swaziland', 'Eswatini'], ['Ceylon', 'Sri Lanka'], ['Holland', 'Netherlands'], ['Turkey', 'Türkiye'], ['Czech Republic', 'Czechia']] as const) {
+      expect(alias(old)?.name, old).toBe(now);
+    }
+    expect(former).toContain('Type Burma, Swaziland, Ceylon, Holland or Turkey into the search box');
+  });
+});
+
 describe('national parks', () => {
   it('adds up the way Parks Canada counts: 37 national parks, 11 reserves, and one urban park apart', () => {
     expect(parkTotals()).toEqual({ parks: 37, reserves: 11, all: 48, urban: 1, heritage: 9 });
@@ -349,8 +440,8 @@ describe('cities by population', () => {
 describe('every guide', () => {
   const ids = guides.map((g) => g.id);
 
-  it('is one of eleven, each on a shelf and in its own place in the order', () => {
-    expect(ids).toHaveLength(11);
+  it('is one of thirteen, each on a shelf and in its own place in the order', () => {
+    expect(ids).toHaveLength(13);
     const topics = guides.map((g) => field(g, 'topic'));
     for (const topic of topics) expect(['world', 'canada', 'making']).toContain(topic);
     for (const shelf of ['world', 'canada', 'making']) expect(topics.filter((t) => t === shelf).length, shelf).toBeGreaterThanOrEqual(2);
