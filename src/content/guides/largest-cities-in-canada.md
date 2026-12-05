@@ -1,9 +1,9 @@
 ---
-title: "Largest Cities in Canada by Population: All 41 Metro Areas"
-description: "Toronto is Canada’s largest city, with 6.2 million people in its metropolitan area, then Montréal and Vancouver. All 41 metropolitan areas, ranked."
+title: "Largest Cities in Canada by Population 2026: All 41 Metro Areas in Order"
+description: "Toronto (6.2M), Montréal (4.3M), Vancouver (2.6M) — all 41 of Canada's census metropolitan areas ranked by 2021 Census population, with 2025 estimates."
 deck: "Toronto is Canada’s largest city, with 6.2 million people in its metropolitan area at the 2021 Census. Montréal is second and Vancouver third. Here are all 41 metropolitan areas in order, and why other lists show different numbers."
 published: 2026-10-11
-updated: 2026-10-11
+updated: 2026-12-03
 minutes: 6
 map: canada-cities
 topic: canada
@@ -31,6 +31,19 @@ sources:
 **Canada’s largest city is Toronto, with 6,202,225 people in its metropolitan area at the 2021 Census. Montréal is second with 4,291,732 and Vancouver third with 2,642,825.** Six metropolitan areas have more than a million people: those three, then Ottawa–Gatineau, Calgary and Edmonton.
 
 The table ranks all 41 of Canada’s census metropolitan areas. They are the same 41 you can mark on the [Canadian cities map](/maps/canada-cities/), which adds four smaller capitals so that every capital is on it.
+
+## The 10 largest, at a glance
+
+1. Toronto — 6,202,225
+2. Montréal — 4,291,732
+3. Vancouver — 2,642,825
+4. Ottawa–Gatineau — 1,488,307
+5. Calgary — 1,481,806
+6. Edmonton — 1,418,118
+7. Québec City — 839,311
+8. Winnipeg — 834,678
+9. Hamilton — 785,184
+10. Kitchener–Cambridge–Waterloo — 575,847
 
 ## All 41, ranked by population
 
@@ -121,7 +134,7 @@ Six of the 41 were new in 2021, having grown past the threshold: Fredericton, Dr
 
 <!-- /data:cma-by-province -->
 
-Ontario has 16 of the 41. Prince Edward Island and the three territories have none: Charlottetown, Whitehorse, Yellowknife and Iqaluit are capitals, but none is a census metropolitan area. They are on the cities map all the same.
+Ontario has 16 of the 41. Prince Edward Island and the three territories have none: Charlottetown, Whitehorse, Yellowknife and Iqaluit are capitals, but none is a census metropolitan area. They are on the cities map all the same. For the provinces themselves, see [Canada’s 10 provinces and 3 territories](/guides/canada-provinces-and-territories/).
 
 ## The capital is often not the largest city
 
@@ -137,6 +150,16 @@ Ontario has 16 of the 41. Prince Edward Island and the three territories have no
 Yes. Cities have grown, and Statistics Canada publishes estimates between censuses. Its estimate for 1 July 2025 was 31,169,100 people in the 41 metropolitan areas, or 74.8% of Canadians. From 2024 to 2025 the fastest growth was in Edmonton (up 3.0%), Moncton (2.9%) and Calgary (2.9%), while Toronto’s population was virtually unchanged.
 
 Those estimates start from the 2021 Census, which is why the ranking above uses it: it is the most recent full count. A new census was taken in 2026, and Statistics Canada has scheduled its first results, the population and dwelling counts, for 10 February 2027.
+
+## Frequently asked questions
+
+**What is the largest city in Canada?** Toronto, with 6,202,225 people in its metropolitan area at the 2021 Census.
+
+**What are the 10 largest cities in Canada?** Toronto, Montréal, Vancouver, Ottawa–Gatineau, Calgary, Edmonton, Québec City, Winnipeg, Hamilton and Kitchener–Cambridge–Waterloo — in that order, by metropolitan-area population.
+
+**Is Toronto bigger than Montreal?** Yes. Toronto’s metropolitan area had 6,202,225 people at the 2021 Census, against 4,291,732 for Montréal.
+
+**Why do different lists rank Canadian cities differently?** A ranking by municipality counts only the people inside each city’s own limits, and city limits are drawn very differently from one place to the next. A ranking by metropolitan area, like this one, compares like with like.
 
 ## From a list to a map
 
