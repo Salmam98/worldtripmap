@@ -1,5 +1,5 @@
 ---
-title: "Largest Cities in Canada by Population 2026: All 41 Metro Areas in Order"
+title: "Largest Cities in Canada by Population 2026: All 41 Ranked"
 description: "Toronto (6.2M), Montréal (4.3M), Vancouver (2.6M) — all 41 of Canada's census metropolitan areas ranked by 2021 Census population, with 2025 estimates."
 deck: "Toronto is Canada’s largest city, with 6.2 million people in its metropolitan area at the 2021 Census. Montréal is second and Vancouver third. Here are all 41 metropolitan areas in order, and why other lists show different numbers."
 published: 2026-10-11
