@@ -85,6 +85,7 @@ export const MAP_PAGES: Record<MapId, MapPageCopy> = {
         'Canada has <strong>10 provinces and 3 territories</strong>, and each is one place on this map. Your count and percentage are out of those 13.',
         'That percentage is a share of provinces and territories. It is not a share of Canada’s land: Nunavut alone is a fifth of the country by area, and it counts for one thirteenth here.',
         'To show how much of each one you have seen, open it in the list and tick the places you have been to. There are <strong>178 places</strong> across the country: the 45 largest cities, every national park, the World Heritage Sites and a short list of well-known attractions. Each province and territory then shows its own percentage, and together they give one for Canada.',
+        'The 45 cities are ranked by population in the <a href="/guides/largest-cities-in-canada/">largest cities in Canada</a> guide.',
         'Those percentages are shares of the places on our list. Someone who has only been to Toronto has ticked 1 of Ontario’s 31 places, which is 3%. The list is a selection, so 100% means every place on it, not every corner of the province.',
         'The map shows the same thing in colour. Once you have ticked a place, each province and territory you have marked is shaded by its percentage: the darker the green, the more of its places you have ticked. One with nothing ticked yet is the palest.',
         'Once you have marked something, the panel also shows how much of Canada’s total area lies inside the provinces and territories you have marked, clearly labelled as a separate figure.',
@@ -145,6 +146,7 @@ export const MAP_PAGES: Record<MapId, MapPageCopy> = {
       heading: 'Which cities are on this map',
       body: [
         'The map has <strong>45 cities</strong>, chosen by a fixed rule rather than by taste: all 41 census metropolitan areas from Statistics Canada’s 2021 Census, plus the four capitals that are not metropolitan areas (Charlottetown, Whitehorse, Yellowknife and Iqaluit). That covers Ottawa and every provincial and territorial capital.',
+        'The full ranking, with populations, is in the <a href="/guides/largest-cities-in-canada/">largest cities in Canada by population</a> guide.',
         'A census metropolitan area is a city together with the communities around it, so “Toronto” here includes places such as Mississauga and Brampton, and a few entries carry the paired names Statistics Canada uses, like Kitchener–Cambridge–Waterloo.',
         'Your percentage is a share of these 45 cities. Canada has thousands of other cities, towns and villages that are not on the list, so this is not a measure of how much of the country you have seen.',
         'City progress is separate from the provinces you have marked: nothing here marks a province unless you choose to add a suggested one. The cities you mark do count toward each province’s percentage of places on the <a href="/maps/canada/">Canada map</a>, where the same 45 cities are listed.',
