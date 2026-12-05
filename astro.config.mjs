@@ -19,6 +19,11 @@ export default defineConfig({
     '/canada': '/maps/canada/',
     '/world': '/maps/world/',
     '/poster': '/travel-map-poster/',
+    // Candidate 404s (2026-12-02 prep): these URLs 404 today; exact GSC
+    // "Not found" URLs still to confirm in Search Console after deploy.
+    '/guides/canada-cities/': '/maps/canada-cities/',
+    '/guides/largest-cities/': '/guides/largest-cities-in-canada/',
+    '/canada-cities/': '/maps/canada-cities/',
   },
   vite: {
     build: { assetsInlineLimit: 0, chunkSizeWarningLimit: 1200 },
