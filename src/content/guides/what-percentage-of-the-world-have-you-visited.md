@@ -125,3 +125,6 @@ Every figure on the site says what it is a share of. The rules are set out on th
 One footnote on the denominator: 195 is what the world adds up to now. It was 38 states smaller in 1990, and [the newest countries in the world](/guides/newest-countries-in-the-world/) shows when each of them joined.
 
 If you have not counted yet, the [countries checklist](/guides/countries-visited-checklist/) lists all 195 by continent. If you are unsure whether a layover counts, see [what counts as visiting a country](/guides/what-counts-as-visiting-a-country/). And once the number is on a map, [how to print a travel map poster](/guides/print-a-travel-map-poster/) explains how to get it onto a wall.
+
+For the land-area side in full, [the largest countries in the world by area](/guides/largest-countries-in-the-world-by-area/) ranks the top ten and explains why lists disagree about third place.
+
