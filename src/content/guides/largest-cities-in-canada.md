@@ -164,3 +164,6 @@ Those estimates start from the 2021 Census, which is why the ranking above uses 
 ## From a list to a map
 
 A ranking tells you which cities are big. It does not tell you which ones you have seen. On the [cities map](/maps/canada-cities/) you mark the ones you have been to and get a count out of 45. On the [Canada map](/maps/canada/) the same cities sit inside their provinces, next to national parks and landmarks, and each province gets its own percentage. For the provinces themselves, see [Canada’s 10 provinces and 3 territories](/guides/canada-provinces-and-territories/).
+
+Canada is also near the top of a different ranking: [the largest countries in the world by area](/guides/largest-countries-in-the-world-by-area/).
+
