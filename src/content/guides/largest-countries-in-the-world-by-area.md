@@ -38,7 +38,7 @@ Total area means land plus inland water such as lakes and rivers.
 | 9 | Kazakhstan | 2,724,900 |
 | 10 | Algeria | 2,381,741 |
 
-Together, Russia and Canada alone cover about a fifth of the world's land surface. Mark which of the ten you have been to on the [world travel map](/).
+Together, Russia and Canada alone cover about a fifth of the world's land surface. Mark which of the ten you have been to on the [world travel map](/maps/world/).
 
 ## Why the US and China swap places
 
