@@ -382,3 +382,6 @@ Two decisions make your count mean something.
 3. **What to do about an old trip.** The list holds the countries that exist today, so a trip to Yugoslavia or the Soviet Union counts as whichever country holds that ground now. The seven states that have ended, and what each became, are in [countries that no longer exist](/guides/countries-that-no-longer-exist/). The other end of the same story, the states that joined most recently, is in [the newest countries in the world](/guides/newest-countries-in-the-world/).
 
 When you have your number, [turn it into a percentage](/guides/what-percentage-of-the-world-have-you-visited/): it is your count divided by 195.
+
+Curious how your total compares with everyone else's? See [how many countries the average person has visited](/guides/how-many-countries-has-the-average-person-visited/).
+
