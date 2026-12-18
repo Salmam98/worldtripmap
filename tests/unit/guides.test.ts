@@ -440,8 +440,8 @@ describe('cities by population', () => {
 describe('every guide', () => {
   const ids = guides.map((g) => g.id);
 
-  it('is one of thirteen, each on a shelf and in its own place in the order', () => {
-    expect(ids).toHaveLength(13);
+  it('is one of fifteen, each on a shelf and in its own place in the order', () => {
+    expect(ids).toHaveLength(15);
     const topics = guides.map((g) => field(g, 'topic'));
     for (const topic of topics) expect(['world', 'canada', 'making']).toContain(topic);
     for (const shelf of ['world', 'canada', 'making']) expect(topics.filter((t) => t === shelf).length, shelf).toBeGreaterThanOrEqual(2);
