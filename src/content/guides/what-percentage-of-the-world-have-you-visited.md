@@ -8,7 +8,7 @@ minutes: 5
 map: world
 topic: world
 cta: "Find your own percentage"
-image: /og/world.png
+image: /og/guides/what-percentage-of-the-world-have-you-visited.jpg
 order: 6
 sources:
   - title: "Land area (sq. km), indicator AG.LND.TOTL.K2"

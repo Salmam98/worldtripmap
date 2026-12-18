@@ -8,7 +8,7 @@ minutes: 6
 map: world
 topic: world
 cta: "Tick the ones you have been to"
-image: /og/world.png
+image: /og/guides/newest-countries-in-the-world.jpg
 order: 12
 sources:
   - title: "Member States (with dates of admission)"

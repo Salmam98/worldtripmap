@@ -8,7 +8,7 @@ minutes: 6
 map: world
 topic: world
 cta: "Count the countries you have seen"
-image: /og/world.png
+image: /og/guides/countries-that-no-longer-exist.jpg
 order: 13
 sources:
   - title: "UN Member States on the Record"

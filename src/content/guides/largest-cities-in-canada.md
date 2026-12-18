@@ -8,7 +8,7 @@ minutes: 6
 map: canada-cities
 topic: canada
 cta: "Mark the Canadian cities you have been to"
-image: /og/canada-cities.png
+image: /og/guides/largest-cities-in-canada.jpg
 order: 9
 sources:
   - title: "Canada’s large urban centres continue to grow and spread (The Daily, 9 February 2022), with its table of census metropolitan area populations"

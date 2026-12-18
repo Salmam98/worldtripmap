@@ -8,7 +8,7 @@ minutes: 6
 map: canada
 topic: canada
 cta: "Mark the provinces and territories you have explored"
-image: /og/canada.png
+image: /og/guides/canada-provinces-and-territories.jpg
 order: 1
 sources:
   - title: "Provinces and territories"

@@ -8,7 +8,7 @@ minutes: 6
 map: canada
 topic: canada
 cta: "Tick the parks you have been to"
-image: /og/canada.png
+image: /og/guides/canada-national-parks-checklist.jpg
 order: 7
 downloads:
   - label: "National parks checklist, Letter size (PDF)"

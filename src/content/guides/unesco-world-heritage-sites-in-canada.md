@@ -8,7 +8,7 @@ minutes: 8
 map: canada
 topic: canada
 cta: "Tick the World Heritage Sites you have seen"
-image: /og/canada.png
+image: /og/guides/unesco-world-heritage-sites-in-canada.jpg
 order: 8
 sources:
   - title: "States Parties: Canada (properties on the World Heritage List)"

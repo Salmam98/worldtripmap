@@ -8,7 +8,7 @@ minutes: 6
 map: canada
 topic: making
 cta: "Design a poster to print"
-image: /og/poster.png
+image: /og/guides/print-a-travel-map-poster.jpg
 order: 4
 sources:
   - title: "ISO 216:2007, Writing paper and certain classes of printed matter: trimmed sizes, A and B series"

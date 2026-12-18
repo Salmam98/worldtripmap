@@ -8,7 +8,7 @@ minutes: 5
 map: world
 topic: making
 cta: "Start your map"
-image: /og/worldtripmap.png
+image: /og/guides/how-to-make-a-map-of-places-youve-visited.jpg
 order: 3
 sources:
   - title: "Natural Earth: free vector and raster map data"

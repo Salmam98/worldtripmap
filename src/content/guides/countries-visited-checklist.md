@@ -8,7 +8,7 @@ minutes: 5
 map: world
 topic: world
 cta: "Tick them off on the world map"
-image: /og/world.png
+image: /og/guides/countries-visited-checklist.jpg
 order: 5
 downloads:
   - label: "Countries checklist, Letter size (PDF)"

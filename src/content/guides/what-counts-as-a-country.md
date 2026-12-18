@@ -8,7 +8,7 @@ minutes: 6
 map: world
 topic: world
 cta: "Mark countries and territories on the world map"
-image: /og/world.png
+image: /og/guides/what-counts-as-a-country.jpg
 order: 10
 sources:
   - title: "Greenland (the Unity of the Realm)"

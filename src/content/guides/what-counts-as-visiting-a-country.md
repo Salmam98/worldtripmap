@@ -8,7 +8,7 @@ minutes: 5
 map: world
 topic: world
 cta: "Count the countries you have visited"
-image: /og/world.png
+image: /og/guides/what-counts-as-visiting-a-country.jpg
 order: 11
 sources:
   - title: "Countries and territories (the Club’s official list and rule for a visit)"

@@ -8,7 +8,7 @@ minutes: 5
 map: world
 topic: world
 cta: "Count the countries you have explored"
-image: /og/world.png
+image: /og/guides/how-many-countries-are-there.jpg
 order: 2
 sources:
   - title: "About us (membership of the United Nations)"
