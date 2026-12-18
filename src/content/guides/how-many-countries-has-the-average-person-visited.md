@@ -18,7 +18,7 @@ sources:
 
 **The middle American adult has visited 2 countries outside the United States, and the middle Canadian has visited 3–4.** That is from Pew Research Center's spring 2023 survey of 30,861 adults in 24 countries, the best direct data on this question. Across those 24 countries, a median of 79% of adults had been to at least one other country, 34% to one to four, 17% to five to nine, and 13% to ten or more.
 
-So if you have visited five countries, you are already ahead of most people in almost every country Pew surveyed. Mark yours on the [world travel map](/) and see your count and percentage.
+So if you have visited five countries, you are already ahead of most people in almost every country Pew surveyed. Mark yours on the [world travel map](/maps/world/) and see your count and percentage.
 
 ## The answer, country by country
 
